@@ -1,0 +1,18 @@
+body{
+    background-color: rgb(213, 185, 145);
+    /*background-image: url(pres6.png);
+    background-size: 90%;*/
+    
+}
+#tex1{
+padding-left: 0px;
+}
+#tex2{
+padding-left: 45px;
+}
+#tex3{
+padding-left: 195px;
+}
+#letra{
+font-size: 30px;
+}

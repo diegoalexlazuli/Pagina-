@@ -1,0 +1,67 @@
+body{
+    /*background-color: rgb(213, 185, 145);*/
+    background-image: url(HJ.jpg.jpeg);
+    background-size: cover;
+    
+}
+p{
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+}
+#encabezado{
+    color: blue;
+}
+table,tr,th,td{
+        color: rgb(0, 138, 30);
+        border: 1px solid;
+    }
+#Titulo1{
+    color: rgb(5, 223, 77);
+}
+#nut{
+    color: rgb(228, 20, 20);
+}
+#Nom{
+    color: rgb(236, 11, 135);
+}
+#pass{
+    color: blueviolet;
+    font-size: 20px;
+    
+}
+#png{
+    width: 128;
+    height: 200;
+}
+#tit{
+    color: black;
+    border: 1px solid;
+}
+
+.carrusel-texto{
+    color: rgb(76, 32, 11);
+    font-size: 50px;
+    font-style: normal;
+    font-family: Georgia, serif;
+    
+}
+.carrusel-texto2{
+    color: rgb(76, 32, 11);
+    font-size: 20px;
+    font-style: normal;
+    font-family: Georgia, serif;
+    
+}
+
+#tex1{
+padding-left: 0px;
+}
+#tex2{
+padding-left: 45px;
+}
+#tex3{
+padding-left: 195px;
+}
+#letra{
+font-size: 30px;
+}
